@@ -1,3 +1,5 @@
+
+
 # Python 101: Beginner to Advanced 🚀
 
 Welcome to **Python 101** – your ultimate guide to mastering Python! This repository is designed for both beginners and advanced learners, covering everything from the basics to data structures, algorithms, and tricky interview questions.
@@ -31,6 +33,7 @@ python_101/
 1. Clone the repository:
    ```sh
    git clone https://github.com/barada02/python_101.git
+   cd python_101
    ```
 2. Install dependencies (if needed):
    ```sh
@@ -54,4 +57,3 @@ If you find this repository useful, don't forget to ⭐ **star** the repo!
 For any queries or suggestions, feel free to open an issue or start a discussion.
 
 Happy Coding! 🎉
-
